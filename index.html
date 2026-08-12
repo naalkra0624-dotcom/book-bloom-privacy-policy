@@ -1,0 +1,340 @@
+<title>Book Bloom 개인정보처리방침</title>
+<style>
+  :root {
+    --bg: #f8f0e0;
+    --bg-raised: #fbf5e8;
+    --ink: #2c1810;
+    --ink-soft: #5a4530;
+    --muted: #8b6347;
+    --accent: #7b2d3e;
+    --gold: #b8963c;
+    --rule: rgba(184, 150, 60, 0.35);
+    --code-bg: rgba(123, 45, 62, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1005;
+      --bg-raised: #241708;
+      --ink: #f0e0c8;
+      --ink-soft: #d9c6a8;
+      --muted: #bb8a67;
+      --accent: #d98a9a;
+      --gold: #c4a35a;
+      --rule: rgba(196, 163, 90, 0.28);
+      --code-bg: rgba(217, 138, 154, 0.08);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1a1005;
+    --bg-raised: #241708;
+    --ink: #f0e0c8;
+    --ink-soft: #d9c6a8;
+    --muted: #bb8a67;
+    --accent: #d98a9a;
+    --gold: #c4a35a;
+    --rule: rgba(196, 163, 90, 0.28);
+    --code-bg: rgba(217, 138, 154, 0.08);
+  }
+  :root[data-theme="light"] {
+    --bg: #f8f0e0;
+    --bg-raised: #fbf5e8;
+    --ink: #2c1810;
+    --ink-soft: #5a4530;
+    --muted: #8b6347;
+    --accent: #7b2d3e;
+    --gold: #b8963c;
+    --rule: rgba(184, 150, 60, 0.35);
+    --code-bg: rgba(123, 45, 62, 0.06);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  header {
+    margin-bottom: 40px;
+  }
+
+  .eyebrow {
+    font-size: 12.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  h1 {
+    font-family: Georgia, "Iowan Old Style", "Nanum Myeongjo", ui-serif, serif;
+    font-size: clamp(28px, 5vw, 38px);
+    font-weight: 600;
+    color: var(--accent);
+    margin: 10px 0 6px;
+    text-wrap: balance;
+    letter-spacing: 0.01em;
+  }
+
+  .meta {
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  hr.rule {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 32px 0;
+  }
+
+  .intro {
+    font-size: 16.5px;
+    color: var(--ink-soft);
+  }
+
+  section {
+    margin-top: 40px;
+  }
+
+  h2 {
+    font-family: Georgia, "Iowan Old Style", "Nanum Myeongjo", ui-serif, serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 0 0 4px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  h2 .num {
+    font-variant-numeric: tabular-nums;
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--accent);
+    margin: 20px 0 6px;
+  }
+
+  p, li {
+    font-size: 15.5px;
+    color: var(--ink-soft);
+    max-width: 62ch;
+  }
+
+  ul, ol {
+    padding-left: 22px;
+    margin: 10px 0;
+  }
+
+  li + li { margin-top: 8px; }
+
+  .card {
+    background: var(--bg-raised);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 14px 0;
+  }
+
+  .card p:last-child { margin-bottom: 0; }
+
+  .label {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+
+  .label.local { background: color-mix(in srgb, #6b8f71 22%, transparent); color: #4d7355; }
+  .label.network { background: color-mix(in srgb, var(--gold) 22%, transparent); color: var(--gold); }
+  .label.none { background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
+
+  @media (prefers-color-scheme: dark) {
+    .label.local { color: #a8cdb0; }
+  }
+  :root[data-theme="dark"] .label.local { color: #a8cdb0; }
+
+  code {
+    font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+    font-size: 0.9em;
+    background: var(--code-bg);
+    padding: 1px 6px;
+    border-radius: 4px;
+    color: var(--accent);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 14.5px;
+  }
+  th, td {
+    text-align: left;
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink-soft);
+    vertical-align: top;
+  }
+  th {
+    color: var(--ink);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+  }
+  .table-wrap { overflow-x: auto; }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-size: 13.5px;
+    color: var(--muted);
+  }
+
+  a { color: var(--accent); }
+
+  .flower {
+    width: 34px;
+    height: 34px;
+    opacity: 0.9;
+  }
+</style>
+
+<div class="page">
+  <header>
+    <svg class="flower" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g fill="currentColor" style="color: var(--gold)">
+        <ellipse cx="20" cy="9" rx="5" ry="8"/>
+        <ellipse cx="20" cy="31" rx="5" ry="8"/>
+        <ellipse cx="9" cy="20" rx="8" ry="5"/>
+        <ellipse cx="31" cy="20" rx="8" ry="5"/>
+      </g>
+      <circle cx="20" cy="20" r="5.5" fill="var(--accent)"/>
+    </svg>
+    <div class="eyebrow">Book Bloom · 독서 정원</div>
+    <h1>개인정보처리방침</h1>
+    <div class="meta">시행일: 2026년 8월 4일</div>
+  </header>
+
+  <p class="intro">
+    Book Bloom(이하 "앱")은 독서 기록을 정리하고 시각화하는 개인용 독서 다이어리 앱입니다.
+    이 문서는 앱이 어떤 정보를 다루고, 어디에 저장하며, 외부와 무엇을 주고받는지를
+    있는 그대로 설명합니다. 요약하면: <strong>회원가입이 없고, 입력한 독서 기록은
+    기기 안에만 저장되며, 광고·분석·추적은 전혀 사용하지 않습니다.</strong>
+  </p>
+
+  <hr class="rule" />
+
+  <section>
+    <h2><span class="num">01</span> 수집·저장하는 정보</h2>
+    <p>앱은 별도의 회원가입이나 로그인 없이 사용합니다. 아래 정보는 모두
+      <strong>사용자의 기기 안(로컬 데이터베이스)에만</strong> 저장되며, Book Bloom은
+      이를 수집하거나 외부 서버로 전송하지 않습니다.</p>
+    <div class="card">
+      <span class="label local">기기 로컬 저장</span>
+      <p>
+        직접 추가한 책 정보(제목·저자·표지·카테고리), 읽음 상태·진행률·별점·완독일,
+        하이라이트·인용구·독서 노트, 태그·컬렉션·마인드맵 커스터마이징(색상·아이콘),
+        독서 타이머 기록, 알림 설정.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span> 카메라 및 사진 접근</h2>
+    <p>다음 두 기능에서 카메라·사진 라이브러리 권한을 사용합니다. 촬영·선택한
+      이미지는 기기에서 곧바로 처리되며, <strong>어디로도 업로드되지 않습니다.</strong></p>
+    <ul>
+      <li><strong>바코드 스캔</strong> — 책 뒤표지의 바코드(ISBN)를 인식해 검색어로 사용합니다.</li>
+      <li><strong>문장 인식(OCR)</strong> — 책의 한 구절을 촬영하면 기기 내 ML Kit 엔진이
+        텍스트로 변환해 인용구로 저장할 수 있게 해줍니다. 이 인식 과정은 전부
+        기기 안에서 이루어집니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span> 외부 서비스 연동</h2>
+    <p>책을 검색하거나 바코드로 추가할 때, 입력한 검색어(책 제목·저자·ISBN)를
+      아래 두 공개 도서 정보 API로 전송해 제목·저자·표지·분류 정보를 가져옵니다.
+      계정 식별 정보나 기기 식별자는 함께 전송되지 않습니다.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>서비스</th><th>전송되는 정보</th><th>용도</th></tr></thead>
+        <tbody>
+          <tr><td>Google Books API</td><td>검색어(제목/저자/ISBN)</td><td>도서 정보·표지 조회</td></tr>
+          <tr><td>Open Library API</td><td>검색어(제목/저자/ISBN)</td><td>1차 API 실패 시 대체 조회</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>이 조회 결과(제목·저자·표지 등)만 기기에 저장되며, 검색 이력 자체는
+      Book Bloom이 별도로 수집하지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span> 광고 · 분석 · 제3자 공유</h2>
+    <div class="card">
+      <span class="label none">사용하지 않음</span>
+      <p>
+        앱에는 광고 SDK, 분석/추적 도구(예: Google Analytics, Firebase), 크래시 리포팅,
+        회원 계정 시스템이 포함되어 있지 않습니다. 수집한 개인 데이터를 제3자에게
+        판매·공유·제공하지 않습니다.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span> 알림</h2>
+    <p>설정한 시간에 독서 리마인더 알림을 보낼 수 있습니다. 이 알림은 기기 안에서
+      예약·실행되며, 별도의 푸시 서버를 거치지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span> 백업 및 데이터 삭제</h2>
+    <ul>
+      <li><strong>내보내기/백업</strong> — 프로필 화면에서 독서 기록을 JSON/CSV 파일로
+        내보낼 수 있습니다. 이 파일은 사용자가 선택한 위치(기기 저장소, 직접 공유한
+        클라우드 등)에만 저장되며, Book Bloom 서버로 전송되지 않습니다.</li>
+      <li><strong>삭제</strong> — 앱 내에서 개별 책이나 기록을 삭제할 수 있고,
+        기기 설정에서 앱 데이터를 초기화하거나 앱을 삭제하면 저장된 모든 정보가
+        기기에서 완전히 사라집니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span> 아동 대상 여부</h2>
+    <p>이 앱은 특정 연령을 대상으로 설계되지 않았으며, 만 14세 미만 아동으로부터
+      의도적으로 개인정보를 수집하지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">08</span> 정책 변경</h2>
+    <p>앱에 새로운 기능(예: 서버 기반 AI 추천)이 추가되어 데이터 처리 방식이
+      바뀌면 이 문서를 갱신하고 시행일을 함께 업데이트합니다.</p>
+  </section>
+
+  <footer>
+    문의: <a href="mailto:naalkra0624@gmail.com">naalkra0624@gmail.com</a>
+  </footer>
+</div>
